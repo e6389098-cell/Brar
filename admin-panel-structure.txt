@@ -1,0 +1,3 @@
+admin-panel/ ├── app/ │ ├── main.py │ ├── models.py │ ├── database.py │
+├── auth.py │ ├── routers/ │ └── schemas.py ├── Dockerfile ├──
+requirements.txt ├── render.yaml ├── fly.toml └── README.md
